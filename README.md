@@ -23,4 +23,4 @@ I am continuously expanding my expertise in AI-integrated frontend architectures
 - [x] Insight Resume Screener (Completed)
 - [x] Multi-Tenant SaaS Starter (Completed)
 
-📫 **Let's connect:** [LinkedIn](https://linkedin.com/in/manoj-kumar-bb4b60194) | [Portfolio](https://manojcse2.github.io/manoj-portfolio) | [Email](mailto:manojcse2@gmail.com)
+📫 **Let's connect:** [LinkedIn](https://linkedin.com/in/manoj-kumar-bb4b60194) | [Portfolio](https://manojcse2.github.io/manoj-portfolio) | [Email](https://mail.google.com/mail/?view=cm&fs=1&to=manojcse2@gmail.com)
